@@ -1,0 +1,27 @@
+Hazard Manor — Game Info (English)
+===================================
+
+Title:
+Hazard Manor — Dodge the Mayhem, Finish the Chores
+
+Category:
+Casual (Action · Arcade · Party Game · Reaction Game · Cartoon · Single-player · Browser · Free)
+
+TAGS:
+Casual, Action, Arcade, Party Game, Reaction Game, Cartoon, Single-player, Family Game, Level-based, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Keyboard Controls
+
+Short Description:
+Hazard Manor is a chaotic single-player party game: sprint through a booby-trapped mansion, finish every chore on your list, dodge the household hazards, and escape through the exit door before the timer runs out. Bright cartoon art, 50 hand-tuned levels, quick restarts. Learn the rhythm, slip through the cooldown, and chase three stars. Free in your browser.
+
+How to Play:
+You wake up in a mansion that hates you. Every chore on your list is somewhere in the room — a cup of coffee, a toilet to scrub, a TV to turn off, a shower, a plant to water, a fridge to empty, a book to put back — and every one of them sits next to a hazard that wants to stun you. The goal is simple: finish all the chores, then run to the glowing exit door to clear the level.
+
+Move with WASD or the Arrow Keys. Walk onto a chore and hold E (or Space) until it checks off the list. That's the whole loop: find the chore, stand still long enough to do it, survive the room while you're standing there. Pause with P or Esc whenever you need to catch your breath.
+
+The hazards follow a fixed rhythm. A swinging lamp winds up with a red flash, then strikes; a pendulum swings on a timer; a rolling pin rolls across the floor; a spray goes off in bursts; a toaster pops; floor spikes pop up through the boards. Each one telegraphs before it hits. Get caught and you are stunned for a beat and lose one stability heart. Stability hits zero, the run ends. Timer hits zero, the run ends.
+
+The trick is learning the cooldown. Every hazard has a safe window after it strikes — that's when you slip across, stand on a chore, and start holding interact. Completing a chore restores a little stability, so the game rewards being productive rather than hiding in a corner. When every chore on the list is checked off, the exit door lights up. Rush to it.
+
+Three stars is the real score. Finish the level with time to spare and no hits at all, and you get the full three-star rating. One hit drops it to two; running out the clock but still clearing it lands you on the bronze. Fifty levels rise in chaos: more chores on screen, more hazards running at once, tighter timers. How far can you get in the manor?
+
+The art is bright cartoon — exaggerated, slapstick, like a buggy household. Quick restarts keep every run ten to thirty seconds, so one failure never costs you more than a laugh. Free, no install, no login. Wash the mug. Dodge the lamp. Get out.

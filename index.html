@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Hazard Manor — Dodge the Mayhem, Finish the Chores | pipygames.com</title>
+
+  <!-- OG / 社交卡片元数据 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="pipygames.com" />
+  <meta property="og:title" content="Hazard Manor — Dodge the Mayhem, Finish the Chores" />
+  <meta property="og:description" content="Sprint through a booby-trapped mansion, finish every chore and escape the hazards. A chaotic single-player party game." />
+  <meta property="og:image" content="https://pipygames.com/games/hazard-manor/post.jpg" />
+  <meta property="og:url" content="https://pipygames.com/games/hazard-manor" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hazard Manor — Dodge the Mayhem, Finish the Chores" />
+  <meta name="twitter:description" content="Sprint through a booby-trapped mansion, finish every chore and escape the hazards." />
+  <meta name="twitter:image" content="https://pipygames.com/games/hazard-manor/post.jpg" />
+  <meta name="theme-color" content="#2a2140" />
+  <meta name="author" content="pipygames.com" />
+  <meta name="description" content="Sprint through a booby-trapped mansion, finish every chore and escape the hazards. A chaotic single-player party game." />
+
+  <link rel="icon" href="assets/images/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Three.js 本地内置（离线可用，不依赖 CDN） -->
+  <script type="importmap">
+    { "imports": { "three": "./lib/three.module.js" } }
+  </script>
+
+  <!-- ① 配置（数据） -->
+  <script type="module" src="./config/game.config.js"></script>
+  <script type="module" src="./config/levels.js"></script>
+  <script type="module" src="./config/locales.js"></script>
+  <script type="module" src="./config/domains.config.js"></script>
+  <script type="module" src="./config/ads.config.js"></script>
+
+  <!-- ② SDK 配置与实现 -->
+  <script type="module" src="./src/sdk/sdk.config.js"></script>
+  <script type="module" src="./src/sdk/pipysdk.js"></script>
+
+  <!-- ③ Core -->
+  <script type="module" src="./src/core/i18n.js"></script>
+  <script type="module" src="./src/core/storage.js"></script>
+  <script type="module" src="./src/core/audio.js"></script>
+  <script type="module" src="./src/core/assets.js"></script>
+  <script type="module" src="./src/core/share.js"></script>
+  <script type="module" src="./src/core/domainlock.js"></script>
+
+  <!-- ④ Art -->
+  <script type="module" src="./src/art/scene.js"></script>
+  <script type="module" src="./src/art/characters.js"></script>
+  <script type="module" src="./src/art/props.js"></script>
+  <script type="module" src="./src/art/hazards.js"></script>
+  <script type="module" src="./src/art/effects.js"></script>
+
+  <!-- ⑤ UI + 游戏引擎 + 启动 -->
+  <script type="module" src="./src/ui/ui.js"></script>
+  <script type="module" src="./src/game/engine.js"></script>
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <div id="game-canvas"></div>
+  <div id="ui-layer"></div>
+</body>
+</html>
